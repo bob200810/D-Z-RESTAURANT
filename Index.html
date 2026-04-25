@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>D&Z Restaurant</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial;
+  color:white;
+
+  background: 
+    linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.95)),
+    url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5');
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* LOGO NË MES */
+.logo-container {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:40px 0 10px;
+}
+
+.logo-container img {
+  width:180px;
+  border-radius:50%;
+  box-shadow: 0 0 30px gold;
+}
+
+/* TITULLI */
+h1 {
+  text-align:center;
+  color:gold;
+  margin:10px 0;
+}
+
+/* INFO */
+.info {
+  text-align:center;
+  color:#d4af37;
+  margin-bottom:20px;
+}
+
+/* SERVICES */
+.services {
+  text-align:center;
+  margin-bottom:30px;
+  color:gold;
+}
+
+/* MENU */
+.section {
+  padding:20px;
+}
+
+h2 {
+  color:gold;
+  border-bottom:1px solid #333;
+}
+
+.item {
+  display:flex;
+  justify-content:space-between;
+  margin:6px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="logo-container">
+  <img src="logo.png" alt="D&Z Logo">
+</div>
+
+<h1>D&Z RESTAURANT</h1>
+
+<div class="info">
+  <p>📍 Lagja 6, Rruga Kristaq Boshnjaku</p>
+  <p>📞 +355696333318</p>
+</div>
+
+<div class="services">
+  <p>☕ Morning brioches and coffee</p>
+  <p>🍽 Lunch and dinner</p>
+  <p>🎵 Live music</p>
+</div>
+
+<div class="section">
+<h2>Sallata</h2>
+<div class="item"><span>Caesar Salad</span><span>550</span></div>
+<div class="item"><span>Sea Food Salad</span><span>900</span></div>
+<div class="item"><span>Greek Salad</span><span>400</span></div>
+<div class="item"><span>Arugula Salad</span><span>500</span></div>
+</div>
+
+<div class="section">
+<h2>Pasta</h2>
+<div class="item"><span>Bolognese</span><span>600</span></div>
+<div class="item"><span>Seafood Linguine</span><span>750</span></div>
+<div class="item"><span>Shrimp Linguine</span><span>900</span></div>
+</div>
+
+</body>
+</html>
